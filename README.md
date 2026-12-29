@@ -2,6 +2,8 @@
 
 **A video studio that runs itself.** It is built to find a story, check it, write it, voice it, animate it and post it every weekday, with no one at the keyboard.
 
+**Built entirely on an iPad.** No laptop, no desktop. The heavy work runs in the cloud.
+
 <!-- ADD YOUR BEST CLIP HERE: edit this file on GitHub and drag the MP4 into this spot -->
 
 ## How it works
